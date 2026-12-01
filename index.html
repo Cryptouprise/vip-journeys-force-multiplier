@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VIP Journeys × RevBoo</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="A private workspace for VIP Journeys: what we saw, the ads running today, and the new ads we are making.">
+<link rel="icon" href="brand/vip-logo-alt.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F3EC;--paper:#FFFDF9;--ink:#1F1A17;--mut:#6E655D;--line:#E4DACB;--wine:#7E1217;--wine2:#5E0D11;--sand:#B89A6A;--ok:#2F6B45}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Jost,system-ui,sans-serif;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:var(--wine)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+h1,h2,h3,h4{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;margin:0;letter-spacing:-.01em}
+.eyebrow{font:500 11px/1 Jost,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--wine)}
+.muted{color:var(--mut)}
+/* header */
+header.top{position:sticky;top:0;z-index:10;background:rgba(247,243,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.lockup{display:flex;align-items:center;gap:12px;min-width:0}
+.lockup img{height:34px;width:auto}
+.lockup .x{color:var(--sand);font-size:18px}
+.rb{font:600 15px/1 Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.rb span{color:var(--wine)}
+nav.jump{display:flex;gap:18px}
+nav.jump a{font:500 12px/1 Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);text-decoration:none}
+nav.jump a:hover{color:var(--wine)}
+@media(max-width:860px){nav.jump{display:none}}
+/* hero */
+.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;background:#222 url(photos/hero-south-america.jpg) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,10,.15) 0%,rgba(20,12,10,.25) 45%,rgba(20,12,10,.78) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-top:120px;padding-bottom:56px;width:100%}
+.hero .eyebrow{color:#EBD9B8}
+.hero h1{font-family:"Libre Caslon Display",Georgia,serif;font-size:clamp(38px,6.4vw,76px);line-height:1.04;margin:14px 0 16px;max-width:900px}
+.hero p{max-width:640px;font-size:18px;font-weight:300;margin:0;color:#F4ECDF}
+.hero .for{margin-top:22px;display:inline-flex;gap:10px;align-items:center;font-size:13px;letter-spacing:.08em;border:1px solid rgba(255,255,255,.45);padding:8px 14px}
+/* sections */
+section.s{padding:72px 0;border-bottom:1px solid var(--line)}
+.s-head{max-width:760px;margin-bottom:34px}
+.s-head h2{font-size:clamp(30px,4.2vw,46px);line-height:1.12;margin:12px 0 12px}
+.s-head p{margin:0;color:var(--mut);font-size:17px}
+.pill{display:inline-block;font:600 10px/1 Jost,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 9px;border:1px solid}
+.pill.own{color:var(--mut);border-color:#BDB1A2;background:transparent}
+.pill.made{color:#fff;background:var(--wine);border-color:var(--wine)}
+.legend{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13px;color:var(--mut);margin-top:16px}
+/* who */
+.who{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.facts div{background:var(--paper);padding:18px}
+.facts dt{font:500 11px/1.2 Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.facts dd{margin:0;font-family:"Libre Caslon Text",serif;font-size:18px;line-height:1.35;overflow-wrap:anywhere}
+.quote{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:22px;line-height:1.45;border-left:2px solid var(--wine);padding:4px 0 4px 20px;margin:0 0 22px}
+.quote small{display:block;font:400 13px/1.4 Jost,sans-serif;font-style:normal;color:var(--mut);margin-top:8px}
+.badge{width:150px;margin:8px 0 22px;background:var(--wine);padding:14px;border-radius:50%}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{font-size:13px;text-decoration:none;border:1px solid var(--line);background:var(--paper);padding:8px 12px;color:var(--ink)}
+.links a:hover{border-color:var(--wine);color:var(--wine)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:36px}
+.strip figure{margin:0;position:relative;aspect-ratio:3/4;overflow:hidden;background:#ddd}
+.strip img{width:100%;height:100%;object-fit:cover}
+.strip figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px 8px 7px;font-size:11px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+@media(max-width:900px){.who{grid-template-columns:1fr}.strip{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.facts{grid-template-columns:1fr}}
+/* saw */
+.saw{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.saw article{background:var(--paper);border:1px solid var(--line);padding:26px 24px}
+.saw .n{font-family:"Libre Caslon Display",serif;font-size:44px;color:var(--wine);line-height:1}
+.saw h3{font-size:22px;margin:12px 0 10px}
+.saw p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:860px){.saw{grid-template-columns:1fr}}
+/* ads */
+.summary{display:flex;flex-wrap:wrap;gap:24px;margin:0 0 28px;padding:16px 20px;background:var(--paper);border:1px solid var(--line);font-size:14px}
+.summary b{font-family:"Libre Caslon Text",serif;font-size:22px;font-weight:400;color:var(--wine);margin-right:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;align-items:start}
+@media(max-width:400px){.grid{grid-template-columns:1fr}}
+.ad{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.frame{background:#111;display:flex;justify-content:center;align-items:center;overflow:hidden}
+.frame.tall{aspect-ratio:9/16;max-height:560px}
+.frame.square{aspect-ratio:1/1}
+.frame video,.frame img{width:100%;height:100%;object-fit:contain;background:#111}
+.ad-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.ad-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.live{font-size:12px;color:var(--ok);font-weight:500}.live::before{content:"\25CF ";}
+.ad h4{font-size:19px;line-height:1.3}
+.copy{margin:0;font-size:14.5px;color:#3B342E}
+dl{margin:4px 0 0;display:grid;gap:6px;font-size:13px}
+dl div{display:grid;grid-template-columns:78px 1fr;gap:8px}
+dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
+.lib{font-size:13px;font-weight:500;text-decoration:none;margin-top:4px}
+.note{font-size:13px;color:var(--mut);margin:22px 0 0}
+/* new ads */
+.new{background:linear-gradient(180deg,#F2EADF,#F7F3EC)}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:820px){.slots{grid-template-columns:1fr}}
+.slot{background:var(--paper);border:1px solid var(--line);display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:0}
+@media(max-width:520px){.slot{grid-template-columns:1fr}}
+.slot .frame{aspect-ratio:9/16;background:#1B1512;position:relative}
+.slot .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#EBD9B8;text-align:center;padding:16px;background:linear-gradient(160deg,#2a1d18,#140e0c)}
+.slot .ph .v{font-family:"Libre Caslon Display",serif;font-size:34px;color:#fff}
+.slot .ph .st{font:500 11px/1 Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;border:1px solid rgba(235,217,184,.5);padding:7px 10px}
+@media(max-width:520px){.slot .frame{max-height:460px;aspect-ratio:auto;height:420px}}
+.slot .body{padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.slot h3{font-size:24px}
+.approve{margin-top:auto;border-top:1px solid var(--line);padding-top:14px;display:grid;gap:10px}
+.approve .btns{display:flex;gap:8px;flex-wrap:wrap}
+.approve button{flex:1;min-width:120px;font:500 14px/1 Jost,sans-serif;padding:12px 10px;border:1px solid var(--wine);background:var(--wine);color:#fff;cursor:pointer}
+.approve button.alt{background:transparent;color:var(--wine)}
+.approve button:disabled{opacity:.38;cursor:not-allowed}
+.approve textarea{width:100%;min-height:70px;font:400 14px/1.4 Jost,sans-serif;padding:10px;border:1px solid var(--line);background:#FBF8F3;resize:vertical}
+.approve textarea:disabled{opacity:.6}
+.approve .lock{font-size:12.5px;color:var(--mut)}
+/* about us */
+.us{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:820px){.us{grid-template-columns:1fr}}
+.us blockquote{margin:0;font-family:"Libre Caslon Text",serif;font-size:clamp(22px,3vw,30px);line-height:1.35}
+.us .sig{margin-top:16px;font-size:15px;color:var(--mut)}
+.us img{width:100%;aspect-ratio:4/3;object-fit:cover}
+footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
+</style></head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="lockup"><img src="brand/vip-logo.png" alt="VIP Journeys"><span class="x">&times;</span><a class="rb" href="https://revboo.video" target="_blank" rel="noopener">Rev<span>Boo</span></a></div>
+  <nav class="jump"><a href="#who">Who you are</a><a href="#saw">What we saw</a><a href="#current">Your ads today</a><a href="#new">New ads</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">VIP Journeys &times; RevBoo</div>
+  <h1>Your new ads, made to feel as bespoke as the journeys you design.</h1>
+  <p>Mike, this is your private workspace. It shows what we saw, the ads running for Touring Galapagos today, and the two new VIP Journeys ads we are making from them.</p>
+  <div class="for">Prepared for Mike Eiseman, Co-Founder</div>
+</div></section>
+
+<main>
+<section class="s" id="who"><div class="wrap">
+  <div class="s-head"><div class="eyebrow">Who you are</div><h2>VIP Journeys, in your own words</h2>
+  <p>Everything in this section comes from your own website and channels.</p>
+  <div class="legend"><span class="pill own">Your own</span> your photos, words and ads <span class="pill made">Made by RevBoo</span> what we make for you</div></div>
+  <div class="who">
+    <div>
+      <p class="quote">&ldquo;Experience the pinnacle of travel with our bespoke itineraries in South America.&rdquo;<small>vipjourneys.com, home page</small></p>
+      <p class="quote">&ldquo;Your South American Experience is like a production for us.&rdquo;<small>vipjourneys.com, The VIP Experience</small></p>
+      <img class="badge" src="brand/working-with-advisors.png" alt="Working Exclusively with Travel Advisors">
+      <div class="links">
+        <a href="https://www.vipjourneys.com" target="_blank" rel="noopener">vipjourneys.com</a>
+        <a href="https://touringgalapagos.com" target="_blank" rel="noopener">touringgalapagos.com</a>
+        <a href="https://www.instagram.com/vip.journeys/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/VIPJourneys/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.youtube.com/@vipjourneys" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.linkedin.com/company/vipjourneys/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>Co-Founder</dt><dd>Mike Eiseman</dd></div>
+      <div><dt>Founded</dt><dd>2002</dd></div>
+      <div><dt>Based in</dt><dd>Lawrenceville, Georgia</dd></div>
+      <div><dt>Focus</dt><dd>Luxury South America and the Galapagos</dd></div>
+      <div><dt>Sister brand</dt><dd>Touring Galapagos</dd></div>
+      <div><dt>Works with</dt><dd>Travel advisors, exclusively</dd></div>
+    </dl>
+  </div>
+  <div class="strip">
+    <figure><img loading="lazy" src="photos/vip-galapagos.jpg" alt=""><figcaption>Galapagos</figcaption></figure>
+    <figure><img loading="lazy" src="photos/tg-hermes-23.jpg" alt=""><figcaption>Hermes</figcaption></figure>
+    <figure><img loading="lazy" src="photos/vip-machu-picchu.jpg" alt=""><figcaption>Machu Picchu</figcaption></figure>
+    <figure><img loading="lazy" src="photos/tg-hermes-spa.jpg" alt=""><figcaption>Hermes spa</figcaption></figure>
+    <figure><img loading="lazy" src="photos/vip-chile.jpg" alt=""><figcaption>Chile</figcaption></figure>
+    <figure><img loading="lazy" src="photos/vip-yacht.jpg" alt=""><figcaption>Galapagos yachts</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="s" id="saw"><div class="wrap">
+  <div class="s-head"><div class="eyebrow">What we saw</div><h2>A strong product, a steady voice, and one brand doing the advertising</h2></div>
+  <div class="saw">
+    <article><div class="n">I</div><h3>The product is the hero</h3><p>Hand-designed South America and Galapagos journeys, private guides and small luxury yachts like Hermes. The photography on your two sites already looks the part.</p></article>
+    <article><div class="n">II</div><h3>You show up every day</h3><p>VIP Journeys posts on Instagram almost daily, to around 650 followers. The posts are consistent; they are reaching only a small audience so far.</p></article>
+    <article><div class="n">III</div><h3>The ads run under Touring Galapagos</h3><p>We found 12 active Facebook and Instagram ads, all from the Touring Galapagos page. We found none running under the VIP Journeys name on Facebook or Google.</p></article>
+  </div>
+</div></section>
+
+<section class="s" id="current"><div class="wrap">
+  <div class="s-head"><div class="eyebrow">Your ads today</div><h2>What Touring Galapagos is running right now</h2>
+  <p>Pulled from Meta&rsquo;s public Ad Library on December 1, 2026, from the Touring Galapagos page (facebook.com/touringgalapagos). Press play on any video.</p></div>
+  <div class="summary"><span><b>12</b>active ads</span><span><b>10</b>video</span><span><b>2</b>image</span><span><b>Nov 9</b>first start date</span></div>
+  <div class="grid">
+<article class="ad">
+  <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1885776632430363.jpg" src="current/videos/1885776632430363.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Private Luxury Catamaran Experience</h4>
+    <p class="copy">Your Galapagos trip can be unforgettable and effortless. HERMES offers ultra-lux comfort, personalized service, and exceptional cuisine, so you focus on the experience, not the logistics. Send a quick inquiry.</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 24, 2026</dd></div>
+      <div><dt>Format</dt><dd>Video · 0:24 · 9:16</dd></div>
+      <div><dt>Button</dt><dd>See details</dd></div>
+      <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1885776632430363" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1462794979146936.jpg" src="current/videos/1462794979146936.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Unforgettable Moments in Galapagos!</h4>
+    <p class="copy">Escape to a tropical utopia!<br>Explore the unspoiled beauty of Galapagos, where wildlife wonders await. Create unforgettable memories with every step.<br>Ready for an adventure of a lifetime? Click to start planning your dream getaway now!</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 17, 2026</dd></div>
+      <div><dt>Format</dt><dd>Video · 0:21 · 9:16</dd></div>
+      <div><dt>Button</dt><dd>Learn more</dd></div>
+      <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1462794979146936" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/994252100401213.jpg" src="current/videos/994252100401213.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Discover the Islands of Your Dreams!</h4>
+    <p class="copy">Imagine waking up on a volcanic island, surrounded by untouched nature and wildlife that will leave you speechless!<br>Are you ready to create unforgettable memories in the Galapagos?<br>Book your dream trip now!</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 17, 2026</dd></div>
+      <div><dt>Format</dt><dd>Video · 0:33 · 9:16</dd></div>
+      <div><dt>Button</dt><dd>Book now</dd></div>
+      <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=994252100401213" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/2823660874697047.jpg" src="current/videos/2823660874697047.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Save Up To $3,000 in Selected Departures!</h4>
+    <p class="copy">Ready for an Unforgettable Adventure?</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 17, 2026</dd></div>
+      <div><dt>Format</dt><dd>Video · 0:15 · 9:16</dd></div>
+      <div><dt>Button</dt><dd>Book now</dd></div>
+      <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=2823660874697047" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame square"><img loading="lazy" src="current/posters/1882818849815875.jpg" alt="Unforgettable Moments in Galapagos!"></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Unforgettable Moments in Galapagos!</h4>
+    <p class="copy">Explore the stunning natural wonders of the Galapagos Islands with our expert-led tours designed for every explorer.</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 14, 2026</dd></div>
+      <div><dt>Format</dt><dd>Image</dd></div>
+      <div><dt>Button</dt><dd>See details</dd></div>
+      <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1882818849815875" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame square"><video controls preload="none" playsinline poster="current/posters/1954120618890749.jpg" src="current/videos/1954120618890749.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Save Up to $2,000</h4>
+    <p class="copy">You’ve seen the galapagos in documentaries.<br>This is how you experience it: for real.</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 9, 2026</dd></div>
+      <div><dt>Format</dt><dd>Dynamic (several versions) · 0:19 · 1:1</dd></div>
+      <div><dt>Button</dt><dd>See details</dd></div>
+      <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1954120618890749" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1139452388939866.jpg" src="current/videos/1139452388939866.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Explore the Galapagos - NOW Up to $2,000 in Savings</h4>
+    <p class="copy">What if the most untouched place on Earth was experienced from the sea?<br>Sail the Galapagos aboard Endemic.. Intimate, exclusive, and designed for true exploration.</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 9, 2026</dd></div>
+      <div><dt>Format</dt><dd>Video · 0:19 · 9:16</dd></div>
+      <div><dt>Button</dt><dd>See details</dd></div>
+      <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1139452388939866" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1615989910225417.jpg" src="current/videos/1615989910225417.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Ready for an Unforgettable Adventure?</h4>
+    <p class="copy">Escape to a tropical utopia!<br>Explore the unspoiled beauty of Galapagos, where wildlife wonders await. Create unforgettable memories with every step.<br>Ready for an adventure of a lifetime? Click to start planning your dream getaway now!</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 9, 2026</dd></div>
+      <div><dt>Format</dt><dd>Dynamic (several versions) · 0:22 · 9:16</dd></div>
+      <div><dt>Button</dt><dd>Learn more</dd></div>
+      <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1615989910225417" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame square"><img loading="lazy" src="current/posters/1470868565138449.jpg" alt="Sail the Uncharted Galapagos"></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Sail the Uncharted Galapagos</h4>
+    <p class="copy">Want to see the Galapagos differently? Sail aboard HERMES for a refined, all-inclusive experience: world-class chefs, attentive butler service, and elevated comfort from start to finish. Contact us for a tailored quote.</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 9, 2026</dd></div>
+      <div><dt>Format</dt><dd>Dynamic (several versions)</dd></div>
+      <div><dt>Button</dt><dd>See details</dd></div>
+      <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1470868565138449" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/4463312160586661.jpg" src="current/videos/4463312160586661.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Sail the Uncharted Galapagos</h4>
+    <p class="copy">Some places impress you.<br>The Amazon transforms you.<br>An experience shaped by nature, culture, and moments you won’t find anywhere else.</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 9, 2026</dd></div>
+      <div><dt>Format</dt><dd>Video · 0:12 · 9:16</dd></div>
+      <div><dt>Button</dt><dd>See details</dd></div>
+      <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=4463312160586661" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame square"><video controls preload="none" playsinline poster="current/posters/1696861522074467.jpg" src="current/videos/1696861522074467.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Sail the Uncharted Galapagos</h4>
+    <p class="copy">Meet HERMES: the first ultra-luxury catamaran in the Galapagos. With butler service, spa access, and gourmet dining, this is the islands like you’ve never experienced them. Request details &amp; availability.</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 9, 2026</dd></div>
+      <div><dt>Format</dt><dd>Dynamic (several versions) · 0:24 · 1:1</dd></div>
+      <div><dt>Button</dt><dd>See details</dd></div>
+      <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1696861522074467" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+<article class="ad">
+  <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1084688384568559.jpg" src="current/videos/1084688384568559.mp4"></video></div>
+  <div class="ad-body">
+    <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
+    <h4>Ready for an Unforgettable Adventure?</h4>
+    <p class="copy">The Galapagos Islands are a paradise for nature lovers! Swim with sea lions, walk alongside giant tortoises, and explore the mesmerizing underwater world. Your extraordinary adventure awaits!</p>
+    <dl>
+      <div><dt>Started</dt><dd>Nov 9, 2026</dd></div>
+      <div><dt>Format</dt><dd>Video · 0:33 · 9:16</dd></div>
+      <div><dt>Button</dt><dd>Learn more</dd></div>
+      <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
+    </dl>
+    <a class="lib" href="https://www.facebook.com/ads/library/?id=1084688384568559" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
+  </div>
+</article>
+  </div>
+  <p class="note">Two of these ads share one video with different copy, and two share one photo. Ads marked &ldquo;Dynamic&rdquo; rotate several versions; we show the first one the library displays.</p>
+</div></section>
+
+<section class="s new" id="new"><div class="wrap">
+  <div class="s-head"><div class="eyebrow">New ads for VIP Journeys</div><h2>Two versions, luxury and bespoke</h2>
+  <p>You asked us to base an ad on your Touring Galapagos ads and make it feel luxury and bespoke. We are making two versions so you can choose. They will appear here, playable, as soon as they are ready.</p></div>
+  <div class="slots" id="slots"></div>
+</div></section>
+
+<section class="s" id="us"><div class="wrap">
+  <div class="us">
+    <div><div class="eyebrow">About RevBoo</div>
+      <blockquote>&ldquo;We&rsquo;re typically a revenue engine by means of video ads and blogs and social media.&rdquo;</blockquote>
+      <div class="sig">Chase &middot; RevBoo &middot; <a href="https://revboo.video" target="_blank" rel="noopener">revboo.video</a></div></div>
+    <img loading="lazy" src="photos/tg-hermes-16.jpg" alt="Hermes catamaran, from the Touring Galapagos site">
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  Private page for VIP Journeys. Nothing here has been posted, published or sent anywhere. Photos, logos and the current ads belong to VIP Journeys and Touring Galapagos and are shown back to you from your own websites and Meta&rsquo;s public Ad Library. Prepared by RevBoo &middot; revboo.video
+</div></footer>
+
+<script id="manifest-inline" type="application/json">{"_how_to_fill": "vipj-ads agent: drop files in site/videos/ and site/posters/, then set status to 'ready' and fill video/poster/headline/primary_text/cta for each slot. Keep ids stable. Set approval.enabled true only after Charles says the portal route is live, and put each ad's review link in approval_url.", "approval": {"enabled": false, "note": "Opens when your ads are ready."}, "ads": [{"id": "version-a", "label": "Version A", "title": "Luxury and bespoke", "status": "in_production", "aspect": "9:16", "video": null, "poster": null, "headline": null, "primary_text": null, "cta": null, "description": "Built from your Touring Galapagos ads and your own photography, made for VIP Journeys.", "approval_url": null}, {"id": "version-b", "label": "Version B", "title": "Luxury and bespoke", "status": "in_production", "aspect": "9:16", "video": null, "poster": null, "headline": null, "primary_text": null, "cta": null, "description": "A second take on the same idea, so you can compare the two side by side.", "approval_url": null}]}</script>
+<script>
+(function(){
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  function render(m){
+    var on=m.approval&&m.approval.enabled, lockMsg=(m.approval&&m.approval.note)||'Opens when your ads are ready.';
+    document.getElementById('slots').innerHTML=(m.ads||[]).map(function(a){
+      var ready=a.status==='ready'&&a.video;
+      var media=ready?'<video controls preload="metadata" playsinline'+(a.poster?' poster="'+esc(a.poster)+'"':'')+' src="'+esc(a.video)+'"></video>'
+        :'<div class="ph"><span class="v">'+esc(a.label)+'</span><span class="st">In production</span></div>';
+      var live=on&&ready&&a.approval_url, dis=live?'':' disabled';
+      var copy=ready?((a.headline?'<p><b>'+esc(a.headline)+'</b></p>':'')+(a.primary_text?'<p class="copy">'+esc(a.primary_text)+'</p>':'')+(a.cta?'<p class="muted" style="margin:0;font-size:13px">Button: '+esc(a.cta)+'</p>':'')):'';
+      return '<article class="slot" id="'+esc(a.id)+'"><div class="frame">'+media+'</div><div class="body">'+
+        '<span class="pill made" style="align-self:flex-start">Made by RevBoo</span>'+
+        '<h3>'+esc(a.label)+' &middot; '+esc(a.title)+'</h3><p class="muted" style="margin:0;font-size:14.5px">'+esc(a.description)+'</p>'+copy+
+        '<div class="approve"><div class="btns"><button type="button" data-v="approve"'+dis+'>Approve</button><button type="button" class="alt" data-v="changes"'+dis+'>Needs changes</button></div>'+
+        '<textarea placeholder="Notes for us"'+dis+' aria-label="Notes for '+esc(a.label)+'"></textarea>'+
+        '<div class="lock">'+(live?'<a href="'+esc(a.approval_url)+'" target="_blank" rel="noopener">Open the review page &rarr;</a>':esc(lockMsg))+'</div></div>'+
+        '</div></article>';
+    }).join('');
+  }
+  var inline=JSON.parse(document.getElementById('manifest-inline').textContent);
+  render(inline);
+  fetch('ads-manifest.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(m){if(m)render(m);}).catch(function(){});
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  document.addEventListener('play',function(e){vids=[].slice.call(document.querySelectorAll('video'));vids.forEach(function(v){if(v!==e.target)v.pause();});},true);
+})();
+</script>
+</body></html>

@@ -1,0 +1,34 @@
+{
+  "_how_to_fill": "vipj-ads agent: drop files in site/videos/ and site/posters/, then set status to 'ready' and fill video/poster/headline/primary_text/cta for each slot. Keep ids stable. Set approval.enabled true only after Charles says the portal route is live, and put each ad's review link in approval_url.",
+  "approval": { "enabled": false, "note": "Opens when your ads are ready." },
+  "ads": [
+    {
+      "id": "version-a",
+      "label": "Version A",
+      "title": "Luxury and bespoke",
+      "status": "in_production",
+      "aspect": "9:16",
+      "video": null,
+      "poster": null,
+      "headline": null,
+      "primary_text": null,
+      "cta": null,
+      "description": "Built from your Touring Galapagos ads and your own photography, made for VIP Journeys.",
+      "approval_url": null
+    },
+    {
+      "id": "version-b",
+      "label": "Version B",
+      "title": "Luxury and bespoke",
+      "status": "in_production",
+      "aspect": "9:16",
+      "video": null,
+      "poster": null,
+      "headline": null,
+      "primary_text": null,
+      "cta": null,
+      "description": "A second take on the same idea, so you can compare the two side by side.",
+      "approval_url": null
+    }
+  ]
+}
