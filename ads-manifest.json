@@ -1,5 +1,4 @@
 {
-  "_how_to_fill": "See AGENTS.md. Drop files in videos/ and posters/, then for each slot set status 'ready' and fill video, poster, headline, primary_text, cta, based_on (library_id of the client's current ad it grew from), what_changed (2-4 short plain lines) and made_by (which agent made it). Keep ids stable. Set approval.enabled true only after Charles says the review route is live, and put each ad's review link in approval_url.",
   "approval": {
     "enabled": false,
     "note": "Opens when your ads are ready."
