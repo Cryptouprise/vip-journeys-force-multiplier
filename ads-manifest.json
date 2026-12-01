@@ -1,6 +1,9 @@
 {
-  "_how_to_fill": "vipj-ads agent: drop files in site/videos/ and site/posters/, then set status to 'ready' and fill video/poster/headline/primary_text/cta for each slot. Keep ids stable. Set approval.enabled true only after Charles says the portal route is live, and put each ad's review link in approval_url.",
-  "approval": { "enabled": false, "note": "Opens when your ads are ready." },
+  "_how_to_fill": "See AGENTS.md. Drop files in videos/ and posters/, then for each slot set status 'ready' and fill video, poster, headline, primary_text, cta, based_on (library_id of the client's current ad it grew from), what_changed (2-4 short plain lines) and made_by (which agent made it). Keep ids stable. Set approval.enabled true only after Charles says the review route is live, and put each ad's review link in approval_url.",
+  "approval": {
+    "enabled": false,
+    "note": "Opens when your ads are ready."
+  },
   "ads": [
     {
       "id": "version-a",
@@ -8,11 +11,14 @@
       "title": "Luxury and bespoke",
       "status": "in_production",
       "aspect": "9:16",
+      "based_on": null,
       "video": null,
       "poster": null,
       "headline": null,
       "primary_text": null,
       "cta": null,
+      "what_changed": [],
+      "made_by": null,
       "description": "Built from your Touring Galapagos ads and your own photography, made for VIP Journeys.",
       "approval_url": null
     },
@@ -22,11 +28,14 @@
       "title": "Luxury and bespoke",
       "status": "in_production",
       "aspect": "9:16",
+      "based_on": null,
       "video": null,
       "poster": null,
       "headline": null,
       "primary_text": null,
       "cta": null,
+      "what_changed": [],
+      "made_by": null,
       "description": "A second take on the same idea, so you can compare the two side by side.",
       "approval_url": null
     }

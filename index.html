@@ -118,12 +118,48 @@ dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
 .us blockquote{margin:0;font-family:"Libre Caslon Text",serif;font-size:clamp(22px,3vw,30px);line-height:1.35}
 .us .sig{margin-top:16px;font-size:15px;color:var(--mut)}
 .us img{width:100%;aspect-ratio:4/3;object-fit:cover}
+/* teardown under each current ad */
+.td{border-top:1px solid var(--line);padding-top:12px;margin-top:4px;font-size:13.5px}
+.td-h{font:500 10.5px/1 Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-bottom:8px}
+.td p{margin:0 0 6px}.td b{font-weight:600}.td-wait{color:var(--mut);font-style:italic}
+.td .ok b{color:var(--ok)}.td .chg b{color:var(--wine)}
+/* bespoke line */
+.bespoke{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:clamp(19px,2.4vw,24px);line-height:1.4;border-left:2px solid var(--wine);padding:2px 0 2px 18px;margin:0 0 30px;max-width:760px}
+.bespoke small{display:block;font:400 12px/1.4 Jost,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+/* compare: your ad -> our version */
+.cmp{background:var(--paper);border:1px solid var(--line);padding:20px;margin-bottom:28px}
+.cmp-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:16px}
+.cmp-h h3{font-size:26px}
+.cmp-row{display:grid;grid-template-columns:1fr 48px 1fr;gap:12px;align-items:start}
+.cmp-arrow{align-self:center;text-align:center;font-family:"Libre Caslon Display",serif;font-size:34px;color:var(--wine)}
+.side{min-width:0}
+.side .lab{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.side .frame{aspect-ratio:9/16;max-height:520px;position:relative;margin:0 auto}
+.side .frame.square{aspect-ratio:1/1}
+.side .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#EBD9B8;text-align:center;padding:16px;background:linear-gradient(160deg,#2a1d18,#140e0c)}
+.side .ph .v{font-family:"Libre Caslon Display",serif;font-size:30px;color:#fff}
+.side .ph .st{font:500 11px/1 Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;border:1px solid rgba(235,217,184,.5);padding:7px 10px}
+.side .cap{font-size:13.5px;margin:10px 0 0}
+.changes{margin:16px 0 0;padding:14px 16px;background:#F4EDE2;font-size:14px}
+.changes ul{margin:6px 0 0;padding-left:18px}
+@media(max-width:700px){.cmp-row{grid-template-columns:1fr}.cmp-arrow{transform:rotate(90deg);font-size:28px;line-height:1}.side .frame{max-height:460px}}
+/* concepts */
+.concepts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+@media(max-width:400px){.concepts{grid-template-columns:1fr}}
+.cc{background:var(--paper);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.cc .no{font-family:"Libre Caslon Display",serif;font-size:30px;color:var(--wine);line-height:1}
+.cc h3{font-size:21px}
+.cc .hook{font-family:"Libre Caslon Text",serif;font-style:italic;font-size:16px;margin:0}
+.cc ol{margin:0;padding-left:18px;font-size:13.5px;color:#3B342E}
+.cc .why{font-size:13.5px;color:var(--mut);margin:0;border-top:1px solid var(--line);padding-top:10px}
+.cc.wait{align-items:flex-start;justify-content:center;min-height:170px;background:repeating-linear-gradient(135deg,#FFFDF9,#FFFDF9 12px,#F8F2E9 12px,#F8F2E9 24px)}
+.byline{font-size:11.5px;color:var(--mut)}
 footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
 </style></head>
 <body>
 <header class="top"><div class="wrap">
   <div class="lockup"><img src="brand/vip-logo.png" alt="VIP Journeys"><span class="x">&times;</span><a class="rb" href="https://revboo.video" target="_blank" rel="noopener">Rev<span>Boo</span></a></div>
-  <nav class="jump"><a href="#who">Who you are</a><a href="#saw">What we saw</a><a href="#current">Your ads today</a><a href="#new">New ads</a></nav>
+  <nav class="jump"><a href="#who">Who you are</a><a href="#saw">What we saw</a><a href="#current">Your ads today</a><a href="#new">New ads</a><a href="#concepts">Concepts</a></nav>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -185,7 +221,7 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
   <p>Pulled from Meta&rsquo;s public Ad Library on December 1, 2026, from the Touring Galapagos page (facebook.com/touringgalapagos). Press play on any video.</p></div>
   <div class="summary"><span><b>12</b>active ads</span><span><b>10</b>video</span><span><b>2</b>image</span><span><b>Nov 9</b>first start date</span></div>
   <div class="grid">
-<article class="ad">
+<article class="ad" id="ad-1885776632430363">
   <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1885776632430363.jpg" src="current/videos/1885776632430363.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -197,10 +233,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>See details</dd></div>
       <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
     </dl>
+    <div class="td" data-lib="1885776632430363"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1885776632430363" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-1462794979146936">
   <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1462794979146936.jpg" src="current/videos/1462794979146936.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -212,10 +249,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>Learn more</dd></div>
       <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
     </dl>
+    <div class="td" data-lib="1462794979146936"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1462794979146936" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-994252100401213">
   <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/994252100401213.jpg" src="current/videos/994252100401213.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -227,10 +265,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>Book now</dd></div>
       <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
     </dl>
+    <div class="td" data-lib="994252100401213"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=994252100401213" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-2823660874697047">
   <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/2823660874697047.jpg" src="current/videos/2823660874697047.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -242,10 +281,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>Book now</dd></div>
       <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
     </dl>
+    <div class="td" data-lib="2823660874697047"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=2823660874697047" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-1882818849815875">
   <div class="frame square"><img loading="lazy" src="current/posters/1882818849815875.jpg" alt="Unforgettable Moments in Galapagos!"></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -257,10 +297,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>See details</dd></div>
       <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
     </dl>
+    <div class="td" data-lib="1882818849815875"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1882818849815875" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-1954120618890749">
   <div class="frame square"><video controls preload="none" playsinline poster="current/posters/1954120618890749.jpg" src="current/videos/1954120618890749.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -272,10 +313,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>See details</dd></div>
       <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
     </dl>
+    <div class="td" data-lib="1954120618890749"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1954120618890749" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-1139452388939866">
   <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1139452388939866.jpg" src="current/videos/1139452388939866.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -287,10 +329,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>See details</dd></div>
       <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
     </dl>
+    <div class="td" data-lib="1139452388939866"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1139452388939866" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-1615989910225417">
   <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1615989910225417.jpg" src="current/videos/1615989910225417.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -302,10 +345,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>Learn more</dd></div>
       <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
     </dl>
+    <div class="td" data-lib="1615989910225417"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1615989910225417" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-1470868565138449">
   <div class="frame square"><img loading="lazy" src="current/posters/1470868565138449.jpg" alt="Sail the Uncharted Galapagos"></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -317,10 +361,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>See details</dd></div>
       <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
     </dl>
+    <div class="td" data-lib="1470868565138449"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1470868565138449" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-4463312160586661">
   <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/4463312160586661.jpg" src="current/videos/4463312160586661.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -332,10 +377,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>See details</dd></div>
       <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
     </dl>
+    <div class="td" data-lib="4463312160586661"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=4463312160586661" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-1696861522074467">
   <div class="frame square"><video controls preload="none" playsinline poster="current/posters/1696861522074467.jpg" src="current/videos/1696861522074467.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -347,10 +393,11 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>See details</dd></div>
       <div><dt>Goes to</dt><dd><span class="muted">Link not shown in the library</span></dd></div>
     </dl>
+    <div class="td" data-lib="1696861522074467"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1696861522074467" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
-<article class="ad">
+<article class="ad" id="ad-1084688384568559">
   <div class="frame tall"><video controls preload="none" playsinline poster="current/posters/1084688384568559.jpg" src="current/videos/1084688384568559.mp4"></video></div>
   <div class="ad-body">
     <div class="ad-top"><span class="pill own">Your own · Touring Galapagos</span><span class="live">Active</span></div>
@@ -362,6 +409,7 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
       <div><dt>Button</dt><dd>Learn more</dd></div>
       <div><dt>Goes to</dt><dd><a href="https://touringgalapagos.com/galapagos-cruise-promos" target="_blank" rel="noopener">touringgalapagos.com/galapagos-cruise-promos</a></dd></div>
     </dl>
+    <div class="td" data-lib="1084688384568559"><div class="td-h">Our read</div><p class="td-wait">What works and what we would change: in production.</p></div>
     <a class="lib" href="https://www.facebook.com/ads/library/?id=1084688384568559" target="_blank" rel="noopener">View in Meta Ad Library &rarr;</a>
   </div>
 </article>
@@ -371,8 +419,15 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
 
 <section class="s new" id="new"><div class="wrap">
   <div class="s-head"><div class="eyebrow">New ads for VIP Journeys</div><h2>Two versions, luxury and bespoke</h2>
-  <p>You asked us to base an ad on your Touring Galapagos ads and make it feel luxury and bespoke. We are making two versions so you can choose. They will appear here, playable, as soon as they are ready.</p></div>
-  <div class="slots" id="slots"></div>
+  <p>You asked us to base an ad on your Touring Galapagos ads and make it feel luxury and bespoke. We are making two versions so you can choose. Each one sits next to the ad of yours it grew from, so you can see exactly what changed. They will appear here, playable, as soon as they are ready.</p></div>
+  <p class="bespoke"><small>What &ldquo;bespoke&rdquo; means for your ads</small>Made for one traveler, not sold off a rack.</p>
+  <div id="slots"></div>
+</div></section>
+
+<section class="s" id="concepts"><div class="wrap">
+  <div class="s-head"><div class="eyebrow">More concepts</div><h2>Fresh ideas for what comes next</h2>
+  <p>Beyond the two versions above, here are ideas we would like to make for you. Each one starts from your own ships, guides and places.</p></div>
+  <div class="concepts" id="concept-grid"></div>
 </div></section>
 
 <section class="s" id="us"><div class="wrap">
@@ -389,30 +444,83 @@ footer{padding:36px 0 48px;font-size:12.5px;color:var(--mut);line-height:1.7}
   Private page for VIP Journeys. Nothing here has been posted, published or sent anywhere. Photos, logos and the current ads belong to VIP Journeys and Touring Galapagos and are shown back to you from your own websites and Meta&rsquo;s public Ad Library. Prepared by RevBoo &middot; revboo.video
 </div></footer>
 
-<script id="manifest-inline" type="application/json">{"_how_to_fill": "vipj-ads agent: drop files in site/videos/ and site/posters/, then set status to 'ready' and fill video/poster/headline/primary_text/cta for each slot. Keep ids stable. Set approval.enabled true only after Charles says the portal route is live, and put each ad's review link in approval_url.", "approval": {"enabled": false, "note": "Opens when your ads are ready."}, "ads": [{"id": "version-a", "label": "Version A", "title": "Luxury and bespoke", "status": "in_production", "aspect": "9:16", "video": null, "poster": null, "headline": null, "primary_text": null, "cta": null, "description": "Built from your Touring Galapagos ads and your own photography, made for VIP Journeys.", "approval_url": null}, {"id": "version-b", "label": "Version B", "title": "Luxury and bespoke", "status": "in_production", "aspect": "9:16", "video": null, "poster": null, "headline": null, "primary_text": null, "cta": null, "description": "A second take on the same idea, so you can compare the two side by side.", "approval_url": null}]}</script>
+<script id="manifest-inline" type="application/json">{"_how_to_fill": "See AGENTS.md. Drop files in videos/ and posters/, then for each slot set status 'ready' and fill video, poster, headline, primary_text, cta, based_on (library_id of the client's current ad it grew from), what_changed (2-4 short plain lines) and made_by (which agent made it). Keep ids stable. Set approval.enabled true only after Charles says the review route is live, and put each ad's review link in approval_url.", "approval": {"enabled": false, "note": "Opens when your ads are ready."}, "ads": [{"id": "version-a", "label": "Version A", "title": "Luxury and bespoke", "status": "in_production", "aspect": "9:16", "based_on": null, "video": null, "poster": null, "headline": null, "primary_text": null, "cta": null, "what_changed": [], "made_by": null, "description": "Built from your Touring Galapagos ads and your own photography, made for VIP Journeys.", "approval_url": null}, {"id": "version-b", "label": "Version B", "title": "Luxury and bespoke", "status": "in_production", "aspect": "9:16", "based_on": null, "video": null, "poster": null, "headline": null, "primary_text": null, "cta": null, "what_changed": [], "made_by": null, "description": "A second take on the same idea, so you can compare the two side by side.", "approval_url": null}]}</script>
+<script id="current-inline" type="application/json">{"1885776632430363": {"poster": "current/posters/1885776632430363.jpg", "video": "current/videos/1885776632430363.mp4", "headline": "Private Luxury Catamaran Experience", "aspect": "9:16"}, "1462794979146936": {"poster": "current/posters/1462794979146936.jpg", "video": "current/videos/1462794979146936.mp4", "headline": "Unforgettable Moments in Galapagos!", "aspect": "9:16"}, "994252100401213": {"poster": "current/posters/994252100401213.jpg", "video": "current/videos/994252100401213.mp4", "headline": "Discover the Islands of Your Dreams!", "aspect": "9:16"}, "2823660874697047": {"poster": "current/posters/2823660874697047.jpg", "video": "current/videos/2823660874697047.mp4", "headline": "Save Up To $3,000 in Selected Departures!", "aspect": "9:16"}, "1882818849815875": {"poster": "current/posters/1882818849815875.jpg", "video": null, "headline": "Unforgettable Moments in Galapagos!", "aspect": "image"}, "1954120618890749": {"poster": "current/posters/1954120618890749.jpg", "video": "current/videos/1954120618890749.mp4", "headline": "Save Up to $2,000", "aspect": "1:1"}, "1139452388939866": {"poster": "current/posters/1139452388939866.jpg", "video": "current/videos/1139452388939866.mp4", "headline": "Explore the Galapagos - NOW Up to $2,000 in Savings", "aspect": "9:16"}, "1615989910225417": {"poster": "current/posters/1615989910225417.jpg", "video": "current/videos/1615989910225417.mp4", "headline": "Ready for an Unforgettable Adventure?", "aspect": "9:16"}, "1470868565138449": {"poster": "current/posters/1470868565138449.jpg", "video": null, "headline": "Sail the Uncharted Galapagos", "aspect": "image"}, "4463312160586661": {"poster": "current/posters/4463312160586661.jpg", "video": "current/videos/4463312160586661.mp4", "headline": "Sail the Uncharted Galapagos", "aspect": "9:16"}, "1696861522074467": {"poster": "current/posters/1696861522074467.jpg", "video": "current/videos/1696861522074467.mp4", "headline": "Sail the Uncharted Galapagos", "aspect": "1:1"}, "1084688384568559": {"poster": "current/posters/1084688384568559.jpg", "video": "current/videos/1084688384568559.mp4", "headline": "Ready for an Unforgettable Adventure?", "aspect": "9:16"}}</script>
+<script id="teardown-inline" type="application/json">{"ads": []}</script>
+<script id="concepts-inline" type="application/json">{"concepts": []}</script>
 <script>
 (function(){
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+  var J=function(id){try{return JSON.parse(document.getElementById(id).textContent);}catch(e){return null;}};
+  var CUR=J('current-inline')||{};
+  var li=function(arr){return (arr||[]).map(function(x){return '<li>'+esc(x)+'</li>';}).join('');};
+  var by=function(x){return x?'<span class="byline">Made by '+esc(x)+'</span>':'';};
+
+  /* (b) new ads: your ad -> our version */
   function render(m){
     var on=m.approval&&m.approval.enabled, lockMsg=(m.approval&&m.approval.note)||'Opens when your ads are ready.';
     document.getElementById('slots').innerHTML=(m.ads||[]).map(function(a){
       var ready=a.status==='ready'&&a.video;
-      var media=ready?'<video controls preload="metadata" playsinline'+(a.poster?' poster="'+esc(a.poster)+'"':'')+' src="'+esc(a.video)+'"></video>'
+      var src=a.based_on&&CUR[a.based_on];
+      var yours=src?((src.video?'<video controls preload="none" playsinline poster="'+esc(src.poster)+'" src="'+esc(src.video)+'"></video>':'<img loading="lazy" src="'+esc(src.poster)+'" alt="'+esc(src.headline)+'">')):
+        '<div class="ph"><span class="v">Your ad</span><span class="st">Being matched</span></div>';
+      var yoursCap=src?'<p class="cap"><b>'+esc(src.headline)+'</b><br><a class="muted" href="#ad-'+esc(a.based_on)+'">See it in your current ads</a></p>':'<p class="cap muted">We will show which of your ads this version grew from.</p>';
+      var ours=ready?'<video controls preload="metadata" playsinline'+(a.poster?' poster="'+esc(a.poster)+'"':'')+' src="'+esc(a.video)+'"></video>'
         :'<div class="ph"><span class="v">'+esc(a.label)+'</span><span class="st">In production</span></div>';
+      var copy=ready?((a.headline?'<p class="cap"><b>'+esc(a.headline)+'</b></p>':'')+(a.primary_text?'<p class="copy">'+esc(a.primary_text)+'</p>':'')+(a.cta?'<p class="muted" style="margin:0;font-size:13px">Button: '+esc(a.cta)+'</p>':'')):'<p class="cap muted">'+esc(a.description)+'</p>';
+      var chg=(a.what_changed&&a.what_changed.length)?'<div class="changes"><b>What we changed</b><ul>'+li(a.what_changed)+'</ul></div>':'<div class="changes"><b>What we changed</b><p class="muted" style="margin:6px 0 0">In production.</p></div>';
       var live=on&&ready&&a.approval_url, dis=live?'':' disabled';
-      var copy=ready?((a.headline?'<p><b>'+esc(a.headline)+'</b></p>':'')+(a.primary_text?'<p class="copy">'+esc(a.primary_text)+'</p>':'')+(a.cta?'<p class="muted" style="margin:0;font-size:13px">Button: '+esc(a.cta)+'</p>':'')):'';
-      return '<article class="slot" id="'+esc(a.id)+'"><div class="frame">'+media+'</div><div class="body">'+
-        '<span class="pill made" style="align-self:flex-start">Made by RevBoo</span>'+
-        '<h3>'+esc(a.label)+' &middot; '+esc(a.title)+'</h3><p class="muted" style="margin:0;font-size:14.5px">'+esc(a.description)+'</p>'+copy+
+      var shape=src&&src.aspect==='1:1'?' square':'';
+      return '<article class="cmp" id="'+esc(a.id)+'"><div class="cmp-h"><h3>'+esc(a.label)+' &middot; '+esc(a.title)+'</h3>'+by(a.made_by)+'</div>'+
+        '<div class="cmp-row"><div class="side"><div class="lab"><span class="pill own">Your ad</span></div><div class="frame'+shape+'">'+yours+'</div>'+yoursCap+'</div>'+
+        '<div class="cmp-arrow" aria-hidden="true">&rarr;</div>'+
+        '<div class="side"><div class="lab"><span class="pill made">Our version</span></div><div class="frame">'+ours+'</div>'+copy+'</div></div>'+chg+
         '<div class="approve"><div class="btns"><button type="button" data-v="approve"'+dis+'>Approve</button><button type="button" class="alt" data-v="changes"'+dis+'>Needs changes</button></div>'+
         '<textarea placeholder="Notes for us"'+dis+' aria-label="Notes for '+esc(a.label)+'"></textarea>'+
         '<div class="lock">'+(live?'<a href="'+esc(a.approval_url)+'" target="_blank" rel="noopener">Open the review page &rarr;</a>':esc(lockMsg))+'</div></div>'+
-        '</div></article>';
+        '</article>';
     }).join('');
   }
-  var inline=JSON.parse(document.getElementById('manifest-inline').textContent);
-  render(inline);
-  fetch('ads-manifest.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(m){if(m)render(m);}).catch(function(){});
+
+  /* (a) teardown under each current ad */
+  function renderTeardown(t){
+    var rows=t&&(Array.isArray(t.ads)?t.ads:(Array.isArray(t)?t:null));
+    if(!rows)return;
+    var map={};rows.forEach(function(r){if(r&&r.library_id)map[String(r.library_id)]=r;});
+    [].forEach.call(document.querySelectorAll('.td[data-lib]'),function(el){
+      var r=map[el.getAttribute('data-lib')];if(!r)return;
+      var w=r.works||r.what_works||[], c=r.change||r.what_we_would_change||[];
+      if(typeof w==='string')w=[w]; if(typeof c==='string')c=[c];
+      el.innerHTML='<div class="td-h">Our read</div>'+
+        (w.length?'<p class="ok"><b>What works:</b> '+w.map(esc).join(' ')+'</p>':'')+
+        (c.length?'<p class="chg"><b>What we&rsquo;d change:</b> '+c.map(esc).join(' ')+'</p>':'');
+    });
+  }
+
+  /* (c) more concepts */
+  function renderConcepts(d){
+    var list=d&&(Array.isArray(d.concepts)?d.concepts:(Array.isArray(d)?d:null));
+    var g=document.getElementById('concept-grid');
+    if(!list||!list.length){
+      g.innerHTML=[1,2,3,4,5,6].map(function(i){return '<div class="cc wait"><span class="no">'+('0'+i)+'</span><span class="pill made">In production</span></div>';}).join('');
+      return;
+    }
+    g.innerHTML=list.slice(0,8).map(function(c,i){
+      var shots=c.shots||c.shot_outline||[]; if(typeof shots==='string')shots=[shots];
+      return '<article class="cc"><span class="no">'+(i<9?'0':'')+(i+1)+'</span><h3>'+esc(c.title)+'</h3>'+
+        (c.hook?'<p class="hook">&ldquo;'+esc(c.hook)+'&rdquo;</p>':'')+
+        (shots.length?'<ol>'+li(shots)+'</ol>':'')+
+        (c.why?'<p class="why"><b>Why it works:</b> '+esc(c.why)+'</p>':'')+by(c.made_by)+'</article>';
+    }).join('');
+  }
+
+  var getj=function(u){return fetch(u,{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});};
+  render(J('manifest-inline')||{});
+  renderTeardown(J('teardown-inline'));
+  renderConcepts(J('concepts-inline'));
+  getj('ads-manifest.json').then(function(m){if(m)render(m);});
+  getj('data/teardown.json').then(function(t){if(t)renderTeardown(t);});
+  getj('data/concepts.json').then(function(c){if(c)renderConcepts(c);});
   var vids=[].slice.call(document.querySelectorAll('video'));
   document.addEventListener('play',function(e){vids=[].slice.call(document.querySelectorAll('video'));vids.forEach(function(v){if(v!==e.target)v.pause();});},true);
 })();
