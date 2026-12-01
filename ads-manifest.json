@@ -6,8 +6,9 @@
   "ads": [
     {
       "id": "version-a",
-      "label": "Version A",
+      "label": "Ad 1",
       "title": "Hermes",
+      "stage": "First cut, being refined",
       "status": "ready",
       "aspect": "9:16",
       "based_on": "1885776632430363",
@@ -22,15 +23,16 @@
         "A calm narrated voice with matching captions, so it works with the sound on or off.",
         "Ends on VIP Journeys and vipjourneys.com, with no discount message."
       ],
+      "to_confirm": "your Hermes page says 20 guests, while your home page lists Hermes II with 16 passengers. We used 20. Tell us if that should change before anything runs.",
       "made_by": "Jarvis team (ads)",
       "description": "Your Hermes catamaran, told through the details on your own Hermes page.",
-      "approval_url": null,
-      "to_confirm": "your Hermes page says 20 guests, while your home page lists Hermes II with 16 passengers. We used 20. Tell us if that should change before anything runs."
+      "approval_url": null
     },
     {
       "id": "version-b",
-      "label": "Version B",
-      "title": "Bespoke",
+      "label": "Ad 2",
+      "title": "Tell Us Why",
+      "stage": "First cut, being refined",
       "status": "ready",
       "aspect": "9:16",
       "based_on": "1462794979146936",
@@ -45,10 +47,67 @@
         "Shows the range beyond the Galápagos: Machu Picchu and Patagonia.",
         "Ends on VIP Journeys, so the ad builds your name, not one departure."
       ],
+      "to_confirm": null,
       "made_by": "Jarvis team (ads)",
-      "description": "The bespoke story: one traveler, one journey, designed around them.",
-      "approval_url": null,
-      "to_confirm": null
+      "description": "Starts with why the traveler is going, then shows how you design every detail around it.",
+      "approval_url": null
+    },
+    {
+      "id": "version-c",
+      "label": "Ad 3",
+      "title": "One Designer, Three Worlds",
+      "stage": null,
+      "status": "in_production",
+      "aspect": "9:16",
+      "based_on": null,
+      "video": null,
+      "poster": null,
+      "headline": null,
+      "primary_text": null,
+      "cta": null,
+      "what_changed": [],
+      "to_confirm": null,
+      "made_by": null,
+      "description": "From the Galápagos to Machu Picchu to Patagonia: one journey, designed end to end.",
+      "approval_url": null
+    },
+    {
+      "id": "version-d",
+      "label": "Ad 4",
+      "title": "Your Pace",
+      "stage": null,
+      "status": "in_production",
+      "aspect": "9:16",
+      "based_on": null,
+      "video": null,
+      "poster": null,
+      "headline": null,
+      "primary_text": null,
+      "cta": null,
+      "what_changed": [],
+      "to_confirm": null,
+      "made_by": null,
+      "description": "Your mornings, your pace: a trip on Hermes that bends to the traveler, not the other way round.",
+      "approval_url": null
+    },
+    {
+      "id": "version-e",
+      "label": "Ad 5",
+      "title": "The Whole Yacht",
+      "stage": null,
+      "status": "in_production",
+      "aspect": "9:16",
+      "based_on": null,
+      "video": null,
+      "poster": null,
+      "headline": null,
+      "primary_text": null,
+      "cta": null,
+      "what_changed": [],
+      "to_confirm": "whether you would like private charter of Hermes featured in an ad.",
+      "made_by": null,
+      "description": "Hermes as a private charter, for a family, a milestone or a group.",
+      "approval_url": null
     }
   ]
 }
