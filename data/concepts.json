@@ -1,3 +1,92 @@
 {
-  "concepts": []
+ "concepts": [
+  {
+   "id": "c1",
+   "title": "One Day Aboard Hermes",
+   "hook": "One day aboard Hermes. Yours to shape.",
+   "shots": [
+    "First light from a suite balcony",
+    "Kayaks and paddle boards off the stern",
+    "Snorkelling beside a sea turtle",
+    "Lunch in the Paradiso dining room",
+    "The hammam",
+    "Sunset at Kicker Rock"
+   ],
+   "why": "Luxury buyers buy the rhythm of a day, not a spec sheet; a day full of choices is what bespoke looks like.",
+   "made_by": "Jarvis team (ads)"
+  },
+  {
+   "id": "c2",
+   "title": "The Naturalist's Notebook",
+   "hook": "Field notes from the Galápagos, written in the margin of your trip.",
+   "shots": [
+    "A hand-drawn notebook page fills the frame",
+    "Page turn: blue-footed boobies",
+    "Page turn: sea lion pups",
+    "Page turn: giant tortoise",
+    "Closing page: two bilingual guides, one for every ten guests"
+   ],
+   "why": "Turns wildlife footage into visible expertise, the thing that justifies a premium trip.",
+   "made_by": "Jarvis team (ads)"
+  },
+  {
+   "id": "c3",
+   "title": "The Suite",
+   "hook": "Your suite, in eleven seconds of detail.",
+   "shots": [
+    "Floor-to-ceiling window",
+    "Walk-in closet",
+    "Minibar",
+    "Private bathroom",
+    "The bed",
+    "Balcony and jacuzzi, then one pull-out to the sea"
+   ],
+   "why": "Craftsmanship sells at this level; existing walk-through footage, edited like a watch film.",
+   "made_by": "Jarvis team (ads)"
+  },
+  {
+   "id": "c4",
+   "title": "For Travel Advisors",
+   "hook": "Your client asked for the Galápagos. Here is how to say yes.",
+   "shots": [
+    "Fact card: twenty guests, three decks",
+    "Fact card: 4, 5 and 8-day itineraries",
+    "Fact card: available for private charter",
+    "Fact card: spa, chef's menu, a guide for every ten guests",
+    "End: working with travel advisors for 23 years"
+   ],
+   "why": "Made for the advisors who sell the trip: a short brief they can forward to a client.",
+   "made_by": "Jarvis team (ads)"
+  },
+  {
+   "id": "c5",
+   "title": "Six Quiet Frames",
+   "hook": "Sound off. You won't need it.",
+   "shots": [
+    "Twenty guests.",
+    "A balcony of your own.",
+    "A jacuzzi on it.",
+    "A spa aboard.",
+    "A guide for every ten.",
+    "The Galápagos, unhurried."
+   ],
+   "why": "Most feeds play muted; slow, typographic pacing reads as confident and expensive.",
+   "made_by": "Jarvis team (ads)"
+  },
+  {
+   "id": "c6",
+   "title": "Draw the Route",
+   "hook": "Tell us why you travel. We'll draw the route.",
+   "shots": [
+    "His South America map on ivory",
+    "A fine line draws to the Galápagos",
+    "On to Machu Picchu",
+    "On to Patagonia",
+    "A real photo opens at each stop",
+    "End: your journey begins with your interests"
+   ],
+   "why": "Shows design itself, the heart of the VIP Journeys promise, and upgrades the two-destination package ad.",
+   "made_by": "Jarvis team (ads)"
+  }
+ ]
 }
