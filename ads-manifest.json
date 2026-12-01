@@ -1,42 +1,54 @@
 {
   "approval": {
     "enabled": false,
-    "note": "Opens when your ads are ready."
+    "note": "Approval opens here soon. Until then, any notes on either version go straight to Chase."
   },
   "ads": [
     {
       "id": "version-a",
       "label": "Version A",
-      "title": "Luxury and bespoke",
-      "status": "in_production",
+      "title": "Hermes",
+      "status": "ready",
       "aspect": "9:16",
-      "based_on": null,
-      "video": null,
-      "poster": null,
+      "based_on": "1885776632430363",
+      "video": "videos/vipj_A_hermes_9x16.mp4",
+      "poster": "posters/vipj_A_hermes_9x16.jpg",
       "headline": null,
-      "primary_text": null,
+      "primary_text": "Hermes: twenty guests, a private balcony and jacuzzi in every suite, spa with a hammam, bilingual guides.",
       "cta": null,
-      "what_changed": [],
-      "made_by": null,
-      "description": "Built from your Touring Galapagos ads and your own photography, made for VIP Journeys.",
-      "approval_url": null
+      "what_changed": [
+        "Names Hermes from the first second and stays on the ship.",
+        "Uses the details from your Hermes page in place of general words: the suites, the hammam, the chef's menu, the guides.",
+        "A calm narrated voice with matching captions, so it works with the sound on or off.",
+        "Ends on VIP Journeys and vipjourneys.com, with no discount message."
+      ],
+      "made_by": "Jarvis team (ads)",
+      "description": "Your Hermes catamaran, told through the details on your own Hermes page.",
+      "approval_url": null,
+      "to_confirm": "your Hermes page says 20 guests, while your home page lists Hermes II with 16 passengers. We used 20. Tell us if that should change before anything runs."
     },
     {
       "id": "version-b",
       "label": "Version B",
-      "title": "Luxury and bespoke",
-      "status": "in_production",
+      "title": "Bespoke",
+      "status": "ready",
       "aspect": "9:16",
-      "based_on": null,
-      "video": null,
-      "poster": null,
+      "based_on": "1462794979146936",
+      "video": "videos/vipj_B_bespoke_9x16.mp4",
+      "poster": "posters/vipj_B_bespoke_9x16.jpg",
       "headline": null,
-      "primary_text": null,
+      "primary_text": "VIP Journeys: we listen first, then design every detail, from the Galápagos to Machu Picchu to Patagonia.",
       "cta": null,
-      "what_changed": [],
-      "made_by": null,
-      "description": "A second take on the same idea, so you can compare the two side by side.",
-      "approval_url": null
+      "what_changed": [
+        "Opens on why the traveler is going, not only where.",
+        "Tells your way of working in your own words: you listen first, then design every detail.",
+        "Shows the range beyond the Galápagos: Machu Picchu and Patagonia.",
+        "Ends on VIP Journeys, so the ad builds your name, not one departure."
+      ],
+      "made_by": "Jarvis team (ads)",
+      "description": "The bespoke story: one traveler, one journey, designed around them.",
+      "approval_url": null,
+      "to_confirm": null
     }
   ]
 }
